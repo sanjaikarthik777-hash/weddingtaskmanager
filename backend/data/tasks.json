@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Finalize Rose Gold & Champagne Color Scheme",
+    "description": "Sync with the decorator to review color fabrics, ambient light colors, and stage backdrops.",
+    "category": "Decoration",
+    "priority": "High",
+    "status": "Completed",
+    "dueDate": "2026-02-15",
+    "weddingPhase": "Venue Booking",
+    "assignedMember": "Sophia",
+    "budget": 50000,
+    "checklist": [
+      {
+        "id": "c1",
+        "text": "Gather Pinterest inspiration board",
+        "completed": true
+      },
+      {
+        "id": "c2",
+        "text": "Select table runner fabrics",
+        "completed": true
+      },
+      {
+        "id": "c3",
+        "text": "Confirm floral color scheme with florist",
+        "completed": true
+      }
+    ],
+    "progress": 100,
+    "tags": [
+      "decor",
+      "rose-gold"
+    ],
+    "colorLabel": "#B76E79",
+    "id": "86vv87oxsmqwdww8h",
+    "createdAt": "2026-06-27T13:17:18.257Z",
+    "updatedAt": "2026-06-27T13:17:18.257Z"
+  },
+  {
+    "name": "Design Elegant E-Invitations with QR Code",
+    "description": "Design dynamic web page invitations. Embed personal story, timeline, RSVP form and map location.",
+    "category": "Invitation",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2026-07-15",
+    "weddingPhase": "Invitation",
+    "assignedMember": "Julian",
+    "budget": 35000,
+    "checklist": [
+      {
+        "id": "c4",
+        "text": "Write welcome copy",
+        "completed": true
+      },
+      {
+        "id": "c5",
+        "text": "Generate QR code matching table seating",
+        "completed": false
+      },
+      {
+        "id": "c6",
+        "text": "Send test email to parents",
+        "completed": false
+      }
+    ],
+    "progress": 33,
+    "tags": [
+      "invite",
+      "digital"
+    ],
+    "colorLabel": "#D4AF37",
+    "id": "70xk402bcmqwdww8j",
+    "createdAt": "2026-06-27T13:17:18.259Z",
+    "updatedAt": "2026-06-27T13:17:18.259Z"
+  },
+  {
+    "name": "Select Videographer and Pre-Wedding Team",
+    "description": "Schedule interviews with cinematic videographers. Review portfolios from royal themed photoshoots.",
+    "category": "Photography",
+    "priority": "Medium",
+    "status": "Planning",
+    "dueDate": "2026-07-25",
+    "weddingPhase": "Pre Wedding Shoot",
+    "assignedMember": "Sophia",
+    "budget": 200000,
+    "checklist": [
+      {
+        "id": "c7",
+        "text": "Review 3 photographer portfolios",
+        "completed": false
+      },
+      {
+        "id": "c8",
+        "text": "Book dates for Rajasthan pre-shoot",
+        "completed": false
+      }
+    ],
+    "progress": 0,
+    "tags": [
+      "media",
+      "photography"
+    ],
+    "colorLabel": "#C8B6FF",
+    "id": "flu6c0shgmqwdww8l",
+    "createdAt": "2026-06-27T13:17:18.261Z",
+    "updatedAt": "2026-06-27T13:17:18.261Z"
+  },
+  {
+    "name": "Confirm Catering Menu & Live Cocktail Stations",
+    "description": "Schedule a tasting session. Include live pasta stations, custom mocktails, and luxury plated desserts.",
+    "category": "Catering",
+    "priority": "High",
+    "status": "Pending",
+    "dueDate": "2026-08-01",
+    "weddingPhase": "Wedding Ceremony",
+    "assignedMember": "Julian",
+    "budget": 650000,
+    "checklist": [
+      {
+        "id": "c9",
+        "text": "Tasting session at caterers studio",
+        "completed": false
+      },
+      {
+        "id": "c10",
+        "text": "Define vegan & gluten-free options",
+        "completed": false
+      }
+    ],
+    "progress": 0,
+    "tags": [
+      "food",
+      "bar"
+    ],
+    "colorLabel": "#2E8B57",
+    "id": "bitjrm415mqwdww8m",
+    "createdAt": "2026-06-27T13:17:18.262Z",
+    "updatedAt": "2026-06-27T13:17:18.262Z"
+  },
+  {
+    "name": "Order Midnight Navy Tuxedos & Rose Gowns",
+    "description": "Finalize measurements for groom, groomsmen, bride prepping robes and bridesmaids outfits.",
+    "category": "Shopping",
+    "priority": "Medium",
+    "status": "Completed",
+    "dueDate": "2026-04-10",
+    "weddingPhase": "Shopping",
+    "assignedMember": "Sophia",
+    "budget": 150000,
+    "checklist": [
+      {
+        "id": "c11",
+        "text": "Sophia fitting session 1",
+        "completed": true
+      },
+      {
+        "id": "c12",
+        "text": "Julian tailoring finalized",
+        "completed": true
+      }
+    ],
+    "progress": 100,
+    "tags": [
+      "dress",
+      "shopping"
+    ],
+    "colorLabel": "#0F172A",
+    "id": "hggf31lvxmqwdww8n",
+    "createdAt": "2026-06-27T13:17:18.263Z",
+    "updatedAt": "2026-06-27T13:17:18.263Z"
+  },
+  {
+    "name": "video",
+    "description": "sanjai",
+    "category": "Photography",
+    "priority": "Medium",
+    "status": "Planning",
+    "dueDate": "2026-03-26",
+    "weddingPhase": "Venue Booking",
+    "assignedMember": "Sophia",
+    "budget": 50000,
+    "checklist": [],
+    "tags": [],
+    "colorLabel": "#D4AF37",
+    "isArchived": false,
+    "isDeleted": false,
+    "progress": 0,
+    "comments": [],
+    "id": "b7l025gllmqwem1qt",
+    "createdAt": "2026-06-27T13:36:51.797Z",
+    "updatedAt": "2026-06-27T13:36:51.797Z"
+  }
+]

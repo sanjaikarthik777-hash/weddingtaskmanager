@@ -1,0 +1,31 @@
+[
+  {
+    "id": "demo-user-id",
+    "name": "Julian & Sophia",
+    "email": "demo@everafterai.com",
+    "password": "$2a$10$zUv8Fd00iAk23Tg2D2yR2uoTPH78rNp3EHXz8xWK8XExLo7T3Zdeq",
+    "role": "couple",
+    "isVerified": true,
+    "profilePic": "https://images.unsplash.com/photo-1519741497674-611481863552?w=150",
+    "weddingDate": "2026-09-12",
+    "budgetLimit": 2500000,
+    "theme": "rose_gold",
+    "currency": "INR",
+    "createdAt": "2026-06-27T13:17:18.242Z",
+    "updatedAt": "2026-06-27T13:17:18.243Z"
+  },
+  {
+    "name": "Julian & Sophia (Google)",
+    "email": "googleUser@everafterai.com",
+    "password": "$2a$10$SZN.tSDVM4SgCMCIAz8.J.HxQDdSoJafsrIESp.nPXu4bJE.N362S",
+    "role": "couple",
+    "isVerified": true,
+    "weddingDate": "",
+    "budgetLimit": 2000000,
+    "theme": "rose_gold",
+    "currency": "INR",
+    "id": "il4szkxpcmqweefpl",
+    "createdAt": "2026-06-27T13:30:56.649Z",
+    "updatedAt": "2026-06-27T13:30:56.649Z"
+  }
+]

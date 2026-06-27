@@ -1,0 +1,72 @@
+[
+  {
+    "name": "David & Olivia Sterling",
+    "phone": "+1 415-555-0192",
+    "email": "sterling@example.com",
+    "familyGroup": "Bride Family",
+    "mealPreference": "Non-Vegetarian",
+    "invitationStatus": "Sent",
+    "rsvpStatus": "Yes",
+    "tableAssignment": "Table 1 - Royal Orchid",
+    "qrCode": "GUEST-STERLING-001",
+    "id": "9zblijldgmqwdww8q",
+    "createdAt": "2026-06-27T13:17:18.266Z",
+    "updatedAt": "2026-06-27T13:17:18.266Z"
+  },
+  {
+    "name": "Nikhil & Ritu Sharma",
+    "phone": "+91 98765 43210",
+    "email": "nikhil.sharma@example.com",
+    "familyGroup": "Groom Family",
+    "mealPreference": "Vegetarian",
+    "invitationStatus": "Sent",
+    "rsvpStatus": "Yes",
+    "tableAssignment": "Table 2 - Jasmine",
+    "qrCode": "GUEST-SHARMA-002",
+    "id": "2oz3s886ymqwdww8s",
+    "createdAt": "2026-06-27T13:17:18.268Z",
+    "updatedAt": "2026-06-27T13:17:18.268Z"
+  },
+  {
+    "name": "Aria Montgomery",
+    "phone": "+1 650-555-3211",
+    "email": "aria.m@example.com",
+    "familyGroup": "Friends",
+    "mealPreference": "Vegan",
+    "invitationStatus": "Sent",
+    "rsvpStatus": "Pending",
+    "tableAssignment": "Table 5 - Lavender",
+    "qrCode": "GUEST-ARIA-003",
+    "id": "7do6ez6qrmqwdww8t",
+    "createdAt": "2026-06-27T13:17:18.269Z",
+    "updatedAt": "2026-06-27T13:17:18.269Z"
+  },
+  {
+    "name": "Uncle George & Aunt Mary",
+    "phone": "+1 212-555-8932",
+    "email": "mary.g@example.com",
+    "familyGroup": "Bride Family",
+    "mealPreference": "Vegetarian",
+    "invitationStatus": "Sent",
+    "rsvpStatus": "No",
+    "tableAssignment": "Unassigned",
+    "qrCode": "GUEST-MARY-004",
+    "id": "gihr92fyamqwdww8v",
+    "createdAt": "2026-06-27T13:17:18.271Z",
+    "updatedAt": "2026-06-27T13:17:18.271Z"
+  },
+  {
+    "name": "Chef Marcus Vance",
+    "phone": "+1 312-555-1029",
+    "email": "marcus.caterer@example.com",
+    "familyGroup": "VIP Guests",
+    "mealPreference": "Gluten-Free",
+    "invitationStatus": "Sent",
+    "rsvpStatus": "Yes",
+    "tableAssignment": "Table 1 - Royal Orchid",
+    "qrCode": "GUEST-MARCUS-005",
+    "id": "r9643regimqwdww8v",
+    "createdAt": "2026-06-27T13:17:18.271Z",
+    "updatedAt": "2026-06-27T13:17:18.271Z"
+  }
+]

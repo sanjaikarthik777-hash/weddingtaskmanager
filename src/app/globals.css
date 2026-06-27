@@ -1,26 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background-base: #FAFAFA;
+  --text-primary: #1A1A1A;
+  --text-secondary: #666666;
+  --border-color: rgba(0, 0, 0, 0.08);
+  
+  --primary-accent: #B76E79; /* default rose gold */
+  --primary-accent-hover: #A05963;
+  --primary-accent-rgb: 183, 110, 121;
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --card-shadow: 0 10px 30px -10px rgba(183, 110, 121, 0.12), 0 1px 3px rgba(0, 0, 0, 0.02);
+
+  /* Mobile nav height for bottom padding */
+  --mobile-nav-height: 72px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Theme variables overrides */
+body[data-theme="luxury_light"] {
+  --background-base: #FAFAFA;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --primary-accent: #0F172A;
+  --primary-accent-rgb: 15, 23, 42;
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+body[data-theme="luxury_dark"] {
+  --background-base: #0A0A0C;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --primary-accent: #F8FAFC;
+  --primary-accent-rgb: 248, 250, 252;
+  --glass-bg: rgba(15, 15, 20, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+body[data-theme="rose_gold"] {
+  --background-base: #FAF6F6;
+  --text-primary: #4A3B3C;
+  --text-secondary: #8C7577;
+  --border-color: rgba(183, 110, 121, 0.15);
+  --primary-accent: #B76E79;
+  --primary-accent-rgb: 183, 110, 121;
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --card-shadow: 0 15px 30px rgba(183, 110, 121, 0.08);
+}
+
+body[data-theme="champagne"] {
+  --background-base: #FAF8F2;
+  --text-primary: #3E3B33;
+  --text-secondary: #7C7667;
+  --border-color: rgba(212, 175, 55, 0.15);
+  --primary-accent: #D4AF37;
+  --primary-accent-rgb: 212, 175, 55;
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.45);
+  --card-shadow: 0 15px 35px rgba(212, 175, 55, 0.08);
+}
+
+body[data-theme="royal_navy"] {
+  --background-base: #090E1A;
+  --text-primary: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --border-color: rgba(30, 41, 59, 0.5);
+  --primary-accent: #C8B6FF;
+  --primary-accent-rgb: 200, 182, 255;
+  --glass-bg: rgba(15, 23, 42, 0.75);
+  --glass-border: rgba(200, 182, 255, 0.12);
+  --card-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+}
+
+body[data-theme="glass"] {
+  --background-base: #F1F3F9;
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+  --border-color: rgba(255, 255, 255, 0.5);
+  --primary-accent: #C8B6FF;
+  --primary-accent-rgb: 200, 182, 255;
+  --glass-bg: rgba(255, 255, 255, 0.45);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --card-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Global Reset ───────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  /* Prevent text resize on orientation change */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background-base);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.5s ease, color 0.3s ease;
+  overflow-x: hidden;
+  /* Smooth scroll */
+  scroll-behavior: smooth;
+}
+
+/* ── Page content: pad bottom so mobile bottom nav doesn't overlap ── */
+main {
+  padding-bottom: calc(var(--mobile-nav-height) + 1.5rem);
+}
+
+@media (min-width: 1024px) {
+  main {
+    padding-bottom: 3rem;
+  }
+}
+
+/* ── Typography ─────────────────────────────────────────────── */
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-sans-title {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ── Glassmorphism ──────────────────────────────────────────── */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px) saturate(160%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--card-shadow);
+}
+
+.glass-premium {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.4) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.03), inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+body[data-theme="luxury_dark"] .glass-premium,
+body[data-theme="royal_navy"] .glass-premium {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(15, 23, 42, 0.4) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* ── Borders & Shadows ──────────────────────────────────────── */
+.gold-border {
+  border: 1px solid transparent;
+  background-image: linear-gradient(var(--glass-bg), var(--glass-bg)), 
+                    linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #AA7C11 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.rose-gold-border {
+  border: 1px solid transparent;
+  background-image: linear-gradient(var(--glass-bg), var(--glass-bg)), 
+                    linear-gradient(135deg, #B76E79 0%, #F8E8EE 50%, #A05963 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.glow-rose {
+  box-shadow: 0 0 25px rgba(183, 110, 121, 0.25);
+}
+
+.glow-gold {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.25);
+}
+
+/* ── Animations ─────────────────────────────────────────────── */
+@keyframes float {
+  0%   { transform: translateY(0px) rotate(0deg); }
+  50%  { transform: translateY(-10px) rotate(3deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.delay-1 { animation-delay: 1.5s; }
+.delay-2 { animation-delay: 3s; }
+
+/* ── Scrollbar ──────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(var(--primary-accent-rgb), 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--primary-accent-rgb), 0.5);
+}
+
+/* ── Aurora Background ──────────────────────────────────────── */
+.aurora-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.15;
+  mix-blend-mode: plus-lighter;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 640px) {
+  .aurora-glow {
+    width: 280px;
+    height: 280px;
+    opacity: 0.1;
+  }
+}
+
+.aurora-rose {
+  background: #B76E79;
+  top: 10%;
+  left: -5%;
+}
+
+.aurora-gold {
+  background: #D4AF37;
+  bottom: 10%;
+  right: -5%;
+}
+
+/* ── Grid Overlay ───────────────────────────────────────────── */
+.grid-overlay {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.02) 1px, transparent 1px);
+}
+
+body[data-theme="luxury_dark"] .grid-overlay,
+body[data-theme="royal_navy"] .grid-overlay {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+/* ── Modal responsive helpers ───────────────────────────────── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+@media (max-width: 640px) {
+  .modal-overlay {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .modal-overlay > div {
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    max-height: 92dvh;
+  }
+}
+
+/* ── Table responsive: horizontal scroll with min-width ─────── */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive table {
+  min-width: 640px;
+}
+
+/* ── Touch-friendly tap targets ─────────────────────────────── */
+@media (max-width: 768px) {
+  button, a, [role="button"] {
+    min-height: 40px;
+  }
+
+  select, input, textarea {
+    font-size: 16px !important; /* prevents iOS zoom on focus */
+  }
+}
+
+/* ── Kanban board: horizontal scroll on mobile ──────────────── */
+.kanban-board {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .kanban-board {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .kanban-board {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ── Responsive page padding ────────────────────────────────── */
+.page-container {
+  flex: 1;
+  width: 100%;
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5rem 1rem 5rem;
+  position: relative;
+  z-index: 10;
+}
+
+@media (min-width: 640px) {
+  .page-container {
+    padding: 2rem 1.5rem 5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-container {
+    padding: 2rem 1.5rem 3rem;
+  }
+}
+
+/* ── Utility: hide on small / show on large ─────────────────── */
+.hide-on-mobile {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hide-on-mobile {
+    display: unset;
+  }
 }

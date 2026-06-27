@@ -1,0 +1,102 @@
+[
+  {
+    "id": "m1",
+    "phaseName": "Engagement",
+    "status": "Completed",
+    "progress": 100,
+    "date": "2025-10-15",
+    "notes": "Announced to family, ring ceremony at The Glass House.",
+    "createdAt": "2026-06-27T13:17:18.247Z",
+    "updatedAt": "2026-06-27T13:17:18.247Z"
+  },
+  {
+    "id": "m2",
+    "phaseName": "Venue Booking",
+    "status": "Completed",
+    "progress": 100,
+    "date": "2025-12-01",
+    "notes": "Royal Palace Grounds booked for Ceremony and Reception.",
+    "createdAt": "2026-06-27T13:17:18.249Z",
+    "updatedAt": "2026-06-27T13:17:18.249Z"
+  },
+  {
+    "id": "m3",
+    "phaseName": "Shopping",
+    "status": "In Progress",
+    "progress": 50,
+    "date": "2026-03-10",
+    "notes": "Bridal Couture in progress. Groom fittings scheduled.",
+    "createdAt": "2026-06-27T13:17:18.250Z",
+    "updatedAt": "2026-06-27T13:17:18.250Z"
+  },
+  {
+    "id": "m4",
+    "phaseName": "Invitation",
+    "status": "In Progress",
+    "progress": 20,
+    "date": "2026-05-01",
+    "notes": "Design locked. Printed cards & QR generation.",
+    "createdAt": "2026-06-27T13:17:18.251Z",
+    "updatedAt": "2026-06-27T13:17:18.251Z"
+  },
+  {
+    "id": "m5",
+    "phaseName": "Pre Wedding Shoot",
+    "status": "Pending",
+    "progress": 0,
+    "date": "2026-06-15",
+    "notes": "Locations: Udaipur Lake Palace and desert dunes.",
+    "createdAt": "2026-06-27T13:17:18.252Z",
+    "updatedAt": "2026-06-27T13:17:18.252Z"
+  },
+  {
+    "id": "m6",
+    "phaseName": "Mehendi & Haldi",
+    "status": "Pending",
+    "progress": 0,
+    "date": "2026-09-10",
+    "notes": "Rose garden theme. Marigold floral decorations.",
+    "createdAt": "2026-06-27T13:17:18.252Z",
+    "updatedAt": "2026-06-27T13:17:18.252Z"
+  },
+  {
+    "id": "m7",
+    "phaseName": "Sangeet",
+    "status": "Pending",
+    "progress": 0,
+    "date": "2026-09-11",
+    "notes": "DJ & Choreographer booked. Cocktail bar menu selected.",
+    "createdAt": "2026-06-27T13:17:18.253Z",
+    "updatedAt": "2026-06-27T13:17:18.253Z"
+  },
+  {
+    "id": "m8",
+    "phaseName": "Wedding",
+    "status": "Pending",
+    "progress": 0,
+    "date": "2026-09-12",
+    "notes": "The Big Day! Muhurtham at 10:00 AM.",
+    "createdAt": "2026-06-27T13:17:18.254Z",
+    "updatedAt": "2026-06-27T13:17:18.254Z"
+  },
+  {
+    "id": "m9",
+    "phaseName": "Reception",
+    "status": "Pending",
+    "progress": 0,
+    "date": "2026-09-12",
+    "notes": "Black-tie dinner. Champagne toast.",
+    "createdAt": "2026-06-27T13:17:18.254Z",
+    "updatedAt": "2026-06-27T13:17:18.254Z"
+  },
+  {
+    "id": "m10",
+    "phaseName": "Honeymoon",
+    "status": "Pending",
+    "progress": 0,
+    "date": "2026-09-20",
+    "notes": "Amalfi Coast, Italy booked.",
+    "createdAt": "2026-06-27T13:17:18.255Z",
+    "updatedAt": "2026-06-27T13:17:18.255Z"
+  }
+]

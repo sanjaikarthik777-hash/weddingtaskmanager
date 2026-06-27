@@ -1,0 +1,101 @@
+[
+  {
+    "category": "Venue",
+    "estimated": 900000,
+    "actual": 850000,
+    "paid": 850000,
+    "status": "Completed",
+    "notes": "Royal Palace Grounds booked.",
+    "id": "32eq8rm75mqwdww94",
+    "createdAt": "2026-06-27T13:17:18.280Z",
+    "updatedAt": "2026-06-27T13:17:18.280Z"
+  },
+  {
+    "category": "Catering",
+    "estimated": 700000,
+    "actual": 650000,
+    "paid": 200000,
+    "status": "In Progress",
+    "notes": "Plated dinner + cocktail bar.",
+    "id": "vzimyskqwmqwdww95",
+    "createdAt": "2026-06-27T13:17:18.281Z",
+    "updatedAt": "2026-06-27T13:17:18.281Z"
+  },
+  {
+    "category": "Photography",
+    "estimated": 350000,
+    "actual": 300000,
+    "paid": 0,
+    "status": "Pending",
+    "notes": "Cinematic package.",
+    "id": "ckhvkbkkemqwdww97",
+    "createdAt": "2026-06-27T13:17:18.283Z",
+    "updatedAt": "2026-06-27T13:17:18.283Z"
+  },
+  {
+    "category": "Decoration",
+    "estimated": 250000,
+    "actual": 230000,
+    "paid": 100000,
+    "status": "In Progress",
+    "notes": "Rose Gold & Floral Theme.",
+    "id": "vw24tj0uqmqwdww98",
+    "createdAt": "2026-06-27T13:17:18.284Z",
+    "updatedAt": "2026-06-27T13:17:18.284Z"
+  },
+  {
+    "category": "Shopping",
+    "estimated": 200000,
+    "actual": 180000,
+    "paid": 180000,
+    "status": "Completed",
+    "notes": "Bride & Groom wear.",
+    "id": "2mfkkeic5mqwdww99",
+    "createdAt": "2026-06-27T13:17:18.285Z",
+    "updatedAt": "2026-06-27T13:17:18.285Z"
+  },
+  {
+    "category": "Invitations",
+    "estimated": 50000,
+    "actual": 40000,
+    "paid": 20000,
+    "status": "In Progress",
+    "notes": "Digital invitations & RSVPs.",
+    "id": "x77k3ejp4mqwdww9a",
+    "createdAt": "2026-06-27T13:17:18.286Z",
+    "updatedAt": "2026-06-27T13:17:18.286Z"
+  },
+  {
+    "category": "Entertainment",
+    "estimated": 150000,
+    "actual": 120000,
+    "paid": 50000,
+    "status": "In Progress",
+    "notes": "DJ, choreo and acoustic band.",
+    "id": "qv829q25smqwdww9b",
+    "createdAt": "2026-06-27T13:17:18.287Z",
+    "updatedAt": "2026-06-27T13:17:18.287Z"
+  },
+  {
+    "category": "Catering",
+    "estimated": 1000000,
+    "actual": 1000000,
+    "paid": 10000,
+    "status": "In Progress",
+    "notes": "",
+    "id": "srjs3ih9pmqwen2c5",
+    "createdAt": "2026-06-27T13:37:39.221Z",
+    "updatedAt": "2026-06-27T13:37:39.221Z"
+  },
+  {
+    "category": "DJ",
+    "estimated": 100000,
+    "actual": 100000,
+    "paid": 1000,
+    "status": "In Progress",
+    "notes": "Vendor moorrhy auto-synced.",
+    "id": "10bf2xgmvmqweor1v",
+    "createdAt": "2026-06-27T13:38:57.907Z",
+    "updatedAt": "2026-06-27T13:38:57.907Z"
+  }
+]
