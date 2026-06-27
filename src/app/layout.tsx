@@ -5,7 +5,6 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'EverAfter AI — Premium Wedding Planning & Task Management Platform',
   description: 'Plan your dream wedding effortlessly with AI-powered task management, budget tracking, guest RSVPs, and real-time collaboration.',
-  themeColor: '#B76E79',
 };
 
 export const viewport: Viewport = {
@@ -13,6 +12,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
+  themeColor: '#B76E79',
 };
 
 export default function RootLayout({
