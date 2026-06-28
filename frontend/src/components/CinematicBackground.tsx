@@ -103,7 +103,7 @@ export default function CinematicBackground() {
       ))}
 
       {/* Embedded CSS for falling animation */}
-      <style jsx global>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @keyframes fall {
           0% {
             top: -10%;
@@ -122,7 +122,7 @@ export default function CinematicBackground() {
             opacity: 0;
           }
         }
-      `}</style>
+      ` }} />
     </div>
   );
 }
